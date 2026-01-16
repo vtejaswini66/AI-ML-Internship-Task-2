@@ -1,0 +1,8 @@
+# datasets
+
+Place your datasets in this folder with the following recommended filenames:
+
+- `datasets/house_prices.csv`             (House Prices dataset - train.csv or similar)
+- `datasets/medical_appointments.csv`    (Medical Appointment No Shows dataset)
+
+If you downloaded the Kaggle zip, extract the CSV files and rename them to the filenames above for easy use with the notebook.
